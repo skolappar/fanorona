@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fanorona – Madagaskars nationalspel</title>
+<meta name="description" content="Fanorona: Madagaskars nationalspel. Gå mot en rad stenar eller backa från den – och hela raden försvinner. Lär dig steg för steg, spela mot Kotten eller en kompis. För åk 4–9. Fungerar offline.">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-08">
+<link rel="canonical" href="https://fanorona.skolappar.org/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="sv_SE">
+<meta property="og:url" content="https://fanorona.skolappar.org/">
+<meta property="og:title" content="Fanorona – Madagaskars nationalspel">
+<meta property="og:description" content="Gå mot en rad stenar eller backa från den – och hela raden försvinner. Madagaskars nationalspel.">
+<meta property="og:image" content="https://fanorona.skolappar.org/delningsbild.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f0e5d3">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-180.png">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="stil.css">
+<style>:root{--bg:#f0e5d3;--ink:#3a332e;--muted:#73665a;--accent:#a5562d;--gron:#3f8a72;--lank:#8a3a16;--linje:#47281a;--mal:#2f6fd1;--senast:#5a3626;--ljus0:#fff9ee;--ljus1:#d7c6a2;--mork0:#5a463c;--mork1:#1b1310}</style>
+</head>
+<body>
+<div id="app">
+<section id="vy-start" class="vy aktiv"><div class="start-inner">
+  <div class="start-topp">
+    <canvas class="kotten" width="208" height="208" aria-hidden="true"></canvas>
+    <div><p class="serie">Världens spel</p><h1>Fanorona</h1><p class="ingress">Gå mot en rad stenar eller backa från den – hela raden försvinner! Madagaskars nationalspel.</p></div>
+  </div>
+  <nav class="meny" aria-label="Meny">
+    <button class="stor gron" data-g="lar">Lär dig<span>Regel för regel, med Kotten</span></button>
+    <button class="stor" data-g="kotten">Spela mot Kotten<span>Snäll, Klurig eller Mästare</span></button>
+    <button class="stor" data-g="tva">Två spelare<span>Turas om på samma skärm</span></button>
+    <button class="stor" data-g="ursprung">Var kommer spelet ifrån?<span>Madagaskar i Indiska oceanen</span></button>
+  </nav>
+  <div class="bild-rad" id="start-bild"></div>
+  <details class="vuxen">
+    <summary>För dig som är vuxen</summary>
+    <p>Fanorona är ett strategispel för två från Madagaskar. Man tar motståndarens stenar genom att gå mot dem eller backa från dem – då försvinner hela raden. Barnet tränar riktningar, linjer och att planera kedjor av drag.</p><p>Spelet är Madagaskars nationalspel. I appen lär sig barnet reglerna steg för steg och spelar sedan mot Kotten (tre nivåer) eller mot en kompis på samma skärm.</p>
+    <p>Inga konton, ingen reklam och inget skickas någonstans. Appen fungerar offline efter första besöket.</p>
+    <p><a href="larare.html">Lärarsidan: regler, Lgr22 och källor</a></p>
+  </details>
+  <p class="version">Version 1 · uppdaterad 2026-12-08</p>
+</div></section>
+<section id="vy-spel" class="vy"></section>
+<section id="vy-ursprung" class="vy"><div class="ursprung-inner">
+  <div class="ursprung-topp"><button class="tillbaka" data-g="start">‹ Meny</button><h2>Var kommer spelet ifrån?</h2></div>
+  <div id="ursprung-innehall"></div>
+</div></section>
+</div>
+<script src="kotten.js"></script>
+<script src="sma-ljud.js"></script>
+<script src="karta.js"></script>
+<script src="ai.js"></script>
+<script src="ram.js"></script>
+<script src="hopp-motor.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
