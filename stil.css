@@ -52,7 +52,9 @@ details.vuxen a { color: var(--lank); font-weight: 700; }
   display: flex; align-items: center; gap: 10px;
   padding: max(8px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) 6px max(10px, env(safe-area-inset-left));
 }
-.spel-topp h2 { flex: 1; margin: 0; font-size: 18px; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.spel-topp h2 { flex: 1; min-width: 0; margin: 0; font-size: 18px; line-height: 1.15; text-align: center; }
+@media (max-width: 520px) { .spel-topp h2 { font-size: 16px; } }
+@media (max-width: 370px) { .spel-topp { flex-wrap: wrap; } .spel-topp h2 { order: 3; flex-basis: 100%; } }
 .spel-kropp {
   flex: 1; min-height: 0; display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto auto; grid-template-columns: minmax(0, 1fr);
